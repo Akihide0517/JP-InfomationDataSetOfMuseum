@@ -1,0 +1,5 @@
+components,ibaraki_correct,ibaraki_total,national_correct,national_total,total_correct,total,agreement_percent
+PC1-PC2,22,30,4,4,26,34,76.4705882353
+PC1-PC3,21,30,2,4,23,34,67.6470588235
+PC2-PC3,23,30,4,4,27,34,79.4117647059
+PC1-PC2-PC3,23,30,4,4,27,34,79.4117647059
